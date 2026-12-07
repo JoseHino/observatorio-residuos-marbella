@@ -3,7 +3,7 @@
 Residuos recogidos en Marbella por año, mes y fracción (R.U., envases, vidrio y
 papel-cartón), recogida selectiva y población flotante estimada.
 
-**Web:** https://ammaconsulting.github.io/observatorio-residuos-marbella/
+**Web:** https://josehino.github.io/observatorio-residuos-marbella/
 
 ## Fuentes
 
